@@ -1,0 +1,1 @@
+"""ROCm-Diffusers: High-Throughput Latent Diffusion & UNet/DiT Pipeline\nEngineered for AMD ROCm & PyTorch HIP\n"""\n__version__ = "0.1.0"\n
